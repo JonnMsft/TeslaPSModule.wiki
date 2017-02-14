@@ -1,5 +1,9 @@
 # Welcome to the TeslaPSModule wiki!
 
+## 2017.02.13 Jon Newman
+
+Version 1.0.2: Checked in fix to multi-vehicle support. Thanks to Enrique for assistance!
+
 ## 2015.06.15 Jon Newman
 
 I just checked in the update which enables OAUTH. Previously this module used the Tesla REST API. However, just a few days after I checked it in, Tesla withdrew the REST API, and now only supports the OAUTH API. (I never saw an official announcement, but others have noticed the same thing.) I have some publicity for <https://github.com/JonnMsft/CType> queued up around 2015.06.15 which hopefully will mention TeslaPSModule, so I had to scramble to fix TeslaPSModule before then. This code isn't perfectly organized yet, and a few features are missing, mostly "Set-Tesla" commands which require additional values such as temperature settings.
