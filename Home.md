@@ -1,5 +1,9 @@
 # Welcome to the TeslaPSModule wiki!
 
+## 2017.02.20 Jon Newman
+
+See http://www.powershell.no/homeautomation/2017/02/19/manage-tesla-climate-control-system-using-powershell.html for details on using the module with Scheduled Tasks or Azure Automation!
+
 ## 2017.02.13 Jon Newman
 
 Version 1.0.2: Checked in fix to multi-vehicle support. Thanks to Enrique for assistance!
